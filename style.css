@@ -1,0 +1,55 @@
+.btn1-hover:hover {
+    color: #FF6468;
+}
+
+.box-shadow1 {
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+}
+
+.rouge-orange-fonce-c {
+    /* text-[hsl(358,100%,70%)] */
+}
+
+.btn1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.4em;
+    width: 7em !important;
+    height: 2.5em;
+    border-radius: 0.6em;
+    color: white;
+}
+
+@media (max-width: 1320px) {
+    .cercle1 {
+        width: 3em !important;
+        height: 3em !important;
+    }
+
+    .texte-2 {
+        font-size: 18px !important;
+    }
+    .texte-1 {
+        font-size: 18px !important;
+    }
+}
+@media (max-width: 1040px) {
+    .gap1 {
+        gap: 8px !important;
+    }
+
+    .cercle1 {
+        width: 2em !important;
+        height: 2em !important;
+    }
+
+    .texte-2 {
+        font-size: 12px !important;
+    }
+    .texte-1 {
+        font-size: 12px !important;
+    }
+
+    
+}

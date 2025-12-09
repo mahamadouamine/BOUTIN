@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css">
+    <title>BOUTIN</title>
+</head>
+
+<body>
+    <header>
+        <nav class="box-shadow1 pb-6">
+            <!-- Nav-top -->
+            <div class="flex justify-between my-4 mx-6 sm:mx-20">
+                <!-- left -->
+                <div class="hidden sm:flex sm:flex-col sm:gap-6">
+                    <div class="flex gap-20">
+                        <p>Search books...</p>
+                        <i class="bi bi-search"></i>
+                    </div>
+                    <hr class="text-black">
+                </div>
+                <!-- medium -->
+                <div class="mt-6 sm:mt-0">
+                    <h5 class="flex text-3xl font-bold">BOUTIN</h5>
+                </div>
+                <!-- right -->
+                <div class="hidden sm:flex sm:gap-4">
+                    <div class="relative inline-block">
+                        <i class="bi bi-heart text-xl"></i>
+                        <span
+                            class="absolute -top-3 -right-3 bg-red-600 text-white text-xs font-bold px-1.5 py-0.5 rounded-full">
+                            5
+                        </span>
+                    </div>
+                    /
+                    <div class="relative inline-block">
+                        <i class="bi bi-bookmark text-xl"></i>
+                        <span
+                            class="absolute -top-3 -right-3 bg-red-600 text-white text-xs font-bold px-1.5 py-0.5 rounded-full">
+                            5
+                        </span>
+                    </div>
+                    /
+                    <div class="">
+                        <i class="bi bi-person-fill text-2xl"></i>
+                    </div>
+                </div>
+                <label for="toggleSidebar" class="p-4 sm:hidden text-3xl cursor-pointer">
+                    <div class="font-bold text-4xl p-4 shadow-lg ">
+                        <i class="bi bi-list"></i>
+                    </div>
+                </label>
+
+            </div>
+            <!-- Nav-bottom -->
+            <div class="flex justify-center gap-8 mt-8">
+                <a class="btn1-hover" href="index.html">Home</a>
+                <a class="btn1-hover" href="shop.html">shop</a>
+                <a class="btn1-hover" href="post.html">Post</a>
+                <a class="btn1-hover" href="contact.html">Contact</a>
+            </div>
+        </nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- Sidebar -->
+        <input type="checkbox" id="toggleSidebar" class="peer hidden">
+        <div class="fixed top-52 left-0 w-full bg-white shadow-xl 
+            -translate-x-full peer-checked:translate-x-0 duration-300 flex flex-col">
+            <nav class="m-8 text-xl">
+                <a href="#" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">Home</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">Shop</span>
+                </a>
+
+                <a href="#" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">Post</span>
+                </a>
+
+                <a href="#" class="flex items-center gap-3 p-6 rounded-lg">
+                    <span class="hover:text-[hsl(358,100%,70%)]">Contact</span>
+                </a>
+            </nav>
+        </div>
+
+
+
+
+
+
+
+
+
+
+    </header>
+    <main>
+        <section class="bg-[hsl(40,23%,94%)]">
+            <div class="flex justify-center p-6 lg:p-20 flex-col">
+                <div class="grid grid-cols-6 sm:flex sm:justify-center gap-3  sm:gap-6">
+                    <div
+                        class="col-span-6 flex justify-between w-full items-center px-8 lg:px-20 bg-[hsl(169,19%,89%)] py-20">
+                        <div class="flex flex-col">
+                            <span class="">
+                                <h2 class="lg:text-xl text-[hsl(358,100%,70%)]">BOOKS EVENT 2019</h2>
+                                <p class="font-bold text-xl lg:text-3xl my-2">SALE UP TO</p>
+                                <p class="font-bold text-xl lg:text-3xl">20% OFF</p>
+                            </span>
+                            <span class="btn1 mt-6 bg-[hsl(358,100%,70%)]">Shop Now</span>
+                        </div>
+                        <div>
+                            <img src="outils/book.png" class="w-90" alt="">
+                        </div>
+                    </div>
+                    <div class="col-span-6 flex justify-center items-center flex-col p-6 lg:p-16 bg-[hsl(351,58%,87%)]">
+                        <img class="w-3/4" src="outils/book2.png" alt="">
+                        <div class="flex justify-center flex-col text-center">
+                            <span class="btn1 mt-6 bg-[hsl(149,93%,45%)]
+">Sale -50%</span>
+                            <p class="font-bold text-3xl">Six Little</p>
+                            <p class="font-bold text-3xl">Birds</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-6 lg:flex  lg:justify-center mt-6 lg:mt-20 gap-4 lg:gap-10">
+                    <div
+                        class="col-span-6 sm:col-span-2 flex justify-center items-center gap-6 gap1   lg:w-1/5 py-6 py1 border-2 border-gray-400 hover:bg-white group transition duration-100 ease-in-out hover:scale-110">
+                        <div
+                            class="flex justify-center items-center w-20 h-20 cercle1 bg-white rounded-full border-2 border-gray-400 group-hover:bg-[hsl(358,100%,70%)] group-hover:border-0">
+                            <i
+                                class="fa-solid fa-book text-3xl texte-1 font-bold text-gray-700 group-hover:text-[hsl(358,100%,70%)] group-hover:text-white"></i>
+
+                        </div>
+                        <p class="text-2xl texte-2 font-bold group-hover:text-[hsl(358,100%,70%)]">Classic</p>
+                    </div>
+                    <div
+                        class="col-span-6 sm:col-span-2 flex justify-center items-center gap-6 gap1  lg:w-1/5 py-6 border-2 border-gray-400 hover:bg-white group transition duration-100 ease-in-out hover:scale-110">
+                        <div
+                            class="flex justify-center items-center w-20 h-20 cercle1 bg-white rounded-full border-2 border-gray-400 group-hover:bg-[hsl(358,100%,70%)] group-hover:border-0">
+                            <i
+                                class="fa-solid fa-book text-3xl texte-1 text-gray-700 group-hover:text-[hsl(358,100%,70%)] group-hover:text-white"></i>
+
+                        </div>
+                        <p class="text-2xl texte-2 font-bold">Classic</p>
+                    </div>
+                    <div
+                        class="col-span-6 sm:col-span-2 flex justify-center items-center gap-6 gap1  lg:w-1/5 py-6 border-2 border-gray-400 hover:bg-white group transition duration-100 ease-in-out hover:scale-110">
+                        <div
+                            class="flex justify-center items-center w-20 h-20 cercle1 bg-white rounded-full border-2 border-gray-400 group-hover:bg-[hsl(358,100%,70%)] group-hover:border-0">
+                            <i
+                                class="fa-solid fa-boxes-stacked text-3xl texte-1 text-gray-700 group-hover:text-[hsl(358,100%,70%)] group-hover:text-white"></i>
+
+                        </div>
+                        <p class="text-2xl texte-2 font-bold">Classic</p>
+                    </div>
+                    <div
+                        class="col-span-6 sm:col-span-3 flex justify-center items-center gap-6 gap1  lg:w-1/5 py-6 border-2 border-gray-400 hover:bg-white group transition duration-100 ease-in-out hover:scale-110">
+                        <div
+                            class="flex justify-center items-center w-20 h-20 cercle1 bg-white rounded-full border-2 border-gray-400 group-hover:bg-[hsl(358,100%,70%)] group-hover:border-0">
+                            <i
+                                class="fa-solid fa-face-angry text-3xl texte-1 text-gray-700 group-hover:text-[hsl(358,100%,70%)] group-hover:text-white"></i>
+                            <i class=""></i>
+                        </div>
+                        <p class="text-2xl texte-2 font-bold">Classic</p>
+                    </div>
+                    <div
+                        class="col-span-6 sm:col-span-3 flex justify-center items-center gap-6 gap1  lg:w-1/5 py-6 border-2 border-gray-400 hover:bg-white group transition duration-100 ease-in-out hover:scale-110">
+                        <div
+                            class="flex justify-center items-center w-20 h-20 cercle1 bg-white rounded-full border-2 border-gray-400 group-hover:bg-[hsl(358,100%,70%)] group-hover:border-0">
+                            <i
+                                class="fa-regular fa-heart text-3xl texte-1 text-gray-700 group-hover:text-[hsl(358,100%,70%)] group-hover:text-white"></i>
+                            <i class=""></i>
+                        </div>
+                        <p class="text-2xl texte-2 font-bold">Classic</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Deuxieme section -->
+        <section class=" mt-16">
+            <div class="lg:flex justify-center gap-10 mx-3 sm:mx-10 ">
+                <!-- coté gauche -->
+                <div>
+                    <div>
+                        <h3 class="text-2xl">Featured</h3>
+                        <hr class="w-20 mt-6 border-[hsl(358,100%,70%)]">
+                    </div>
+                    <!-- premiere ligne -->
+                    <div class="flex mt-8 space-x-3 sm:space-x-8">
+                        <span
+                            class="bg-[hsl(0,0%,96%)] px-4  sm:px-10 lg:px-10 xl:px-16 2xl:px-32 py-6 flex flex-col justify-center items-center space-y-3">
+                            <img src="outils/livre1.png" alt="">
+                            <h4>Frank Enstein</h4>
+                            <p>by Nicolas Sumpir</p>
+                            <p>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                            </p>
+                            <p class="text-[hsl(358,100%,70%)]">14 400 F CFA</p>
+                            <span class="btn1 mt-6 bg-[hsl(358,100%,70%)]">Add to Cart</span>
+                        </span>
+                        <span
+                            class="bg-[hsl(0,0%,96%)] px-4 sm:px-10 lg:px-10 xl:px-16 2xl:px-32 py-6 flex flex-col justify-center items-center space-y-3">
+                            <img src="outils/livre2.png" alt="">
+                            <h4>Frank Enstein</h4>
+                            <p>by Nicolas Sumpir</p>
+                            <p>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                            </p>
+                            <p class="text-[hsl(358,100%,70%)]">14 400 F CFA</p>
+                            <span class="btn1 mt-6 bg-[hsl(358,100%,70%)]">Add to Cart</span>
+                        </span>
+                    </div>
+                    <!-- deuxieme ligne -->
+                    <div class="flex mt-8 space-x-3 sm:space-x-8">
+                        <span
+                            class="bg-[hsl(0,0%,96%)] px-4  sm:px-10 lg:px-10 xl:px-16 2xl:px-32 py-6 flex flex-col justify-center items-center space-y-3">
+                            <img src="outils/livre3.png" alt="">
+                            <h4>Frank Enstein</h4>
+                            <p>by Nicolas Sumpir</p>
+                            <p>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                            </p>
+                            <p class="text-[hsl(358,100%,70%)]">14 400 F CFA</p>
+                            <span class="btn1 mt-6 bg-[hsl(358,100%,70%)]">Add to Cart</span>
+                        </span>
+                        <span
+                            class="bg-[hsl(0,0%,96%)] px-4 sm:px-10 lg:px-10 xl:px-16 2xl:px-32 py-6 flex flex-col justify-center items-center space-y-3">
+                            <img src="outils/livre4.png" alt="">
+                            <h4>Frank Enstein</h4>
+                            <p>by Nicolas Sumpir</p>
+                            <p>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                            </p>
+                            <p class="text-[hsl(358,100%,70%)]">14 400 F CFA</p>
+                            <span class="btn1 mt-6 bg-[hsl(358,100%,70%)]">Add to Cart</span>
+                        </span>
+                    </div>
+                    <!-- troisieme ligne -->
+                    <div class="flex mt-8 space-x-3 sm:space-x-8">
+                        <span
+                            class="bg-[hsl(0,0%,96%)] px-4  sm:px-10 lg:px-10 xl:px-16 2xl:px-32 py-6 flex flex-col justify-center items-center space-y-3">
+                            <img src="outils/livre5.png" alt="">
+                            <h4>Frank Enstein</h4>
+                            <p>by Nicolas Sumpir</p>
+                            <p>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                            </p>
+                            <p class="text-[hsl(358,100%,70%)]">14 400 F CFA</p>
+                            <span class="btn1 mt-6 bg-[hsl(358,100%,70%)]">Add to Cart</span>
+                        </span>
+                        <span
+                            class="bg-[hsl(0,0%,96%)] px-4 sm:px-10 lg:px-10 xl:px-16 2xl:px-32 py-6 flex flex-col justify-center items-center space-y-3">
+                            <img src="outils/livre6.png" alt="">
+                            <h4>Frank Enstein</h4>
+                            <p>by Nicolas Sumpir</p>
+                            <p>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                                <i class="bi bi-star"></i>
+                            </p>
+                            <p class="text-[hsl(358,100%,70%)]">14 400 F CFA</p>
+                            <span class="btn1 mt-6 bg-[hsl(358,100%,70%)]">Add to Cart</span>
+                        </span>
+                    </div>
+
+                </div>
+                <!-- coté droite -->
+                <div>
+                    <div>
+                        <h3 class="text-2xl mt-6 lg:mt-0">Best Selling Products</h3>
+                        <hr class="w-20 mt-6 border-[hsl(358,100%,70%)]">
+                    </div>
+                    <div class="mt-8 space-y-8">
+                        <div class="flex items-center gap-10">
+                            <span class="w-28">
+                                <img src="outils/livre1.png" alt="">
+                            </span>
+                            <span class="space-y-3">
+                                <h4>Frank Enstein</h4>
+                                <p>by Nicolas Sumpir</p>
+                                <p>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                </p>
+                                <p class="text-[hsl(358,100%,70%)]">14 400 F CFA</p>
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-10">
+                            <span class="w-28">
+                                <img src="outils/livre2.png" alt="">
+                            </span>
+                            <span class="space-y-3">
+                                <h4>Frank Enstein</h4>
+                                <p>by Nicolas Sumpir</p>
+                                <p>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                </p>
+                                <p class="text-[hsl(358,100%,70%)]">14 400 F CFA</p>
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-10">
+                            <span class="w-28">
+                                <img src="outils/livre3.png" alt="">
+                            </span>
+                            <span class="space-y-3">
+                                <h4>Frank Enstein</h4>
+                                <p>by Nicolas Sumpir</p>
+                                <p>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                    <i class="bi bi-star"></i>
+                                </p>
+                                <p class="text-[hsl(358,100%,70%)]">14 400 F CFA</p>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="">
+            <div class="flex justify-center gap-10 grid grid-cols-6 m-10 2xl:mx-56">
+                <span
+                    class="bg-[hsl(190,30%,94%)] px-4 sm:px-10 lg:px-10 xl:px-16 2xl:px-28 py-6 flex flex-col justify-center items-center space-y-3 col-span-6 lg:col-span-2">
+                    <img src="outils/liv1.png" class="w-80" alt="">
+                    <span class="btn1 mt-6 bg-[hsl(358,100%,70%)]">Add to Cart</span>
+                    <p class="text-2xl">Get 20% off on your first order</p>
+                </span>
+                <span
+                    class="bg-[hsl(21,64%,95%)] px-4 sm:px-10 lg:px-10 xl:px-16 2xl:px-28 py-6 flex flex-col justify-center items-center space-y-3 col-span-6 lg:col-span-2">
+                    <img src="outils/liv2.png" class="w-80" alt="">
+                    <span class="btn1 mt-6 bg-[hsl(358,100%,70%)]">Add to Cart</span>
+                    <p class="text-2xl">Get 20% off on your first order</p>
+                </span>
+                <span
+                    class="bg-[hsl(60,10%,95%)] px-4 sm:px-10 lg:px-10 xl:px-16 2xl:px-28 py-6 flex flex-col justify-center items-center space-y-3 col-span-6 lg:col-span-2">
+                    <img src="outils/liv3.png" class="w-80" alt="">
+                    <span class="btn1 mt-6 bg-[hsl(358,100%,70%)]">Add to Cart</span>
+                    <p class="text-2xl">Get 20% off on your first order</p>
+                </span>
+            </div>
+        </section>
+        <!--avant derniere section -->
+        <section class="flex justify-center flex-col items-center bg-[hsl(0,0%,96%)]">
+            <div class="flex justify-center items-center flex-col p-10">
+                <h3 class="text-3xl mt-6 lg:mt-0">Special Products</h3>
+                <hr class="w-20 mt-6 border-[hsl(358,100%,70%)]">
+            </div>
+            <div class="flex justify-center items-center grid grid-cols-10 space-x-5 px-6">
+                <span
+                    class="  py-6 flex flex-col justify-center items-center space-y-3 col-span-6 lg:col-span-3 xl:col-span-2">
+                    <img src="outils/spec1.png" class="w-80 h-96 " alt="">
+                    <p class="text-xl pt-6">Special product 1</p>
+                    <p class="">by Author Name</p>
+                    <p><span class="line-through">17 500 F CFA</span> <span class="text-[hsl(358,100%,70%)]">20%
+                            off</span></p>
+                </span>
+                <span
+                    class="   py-6 flex flex-col justify-center items-center space-y-3 col-span-6 lg:col-span-2 hidden xl:flex">
+                    <img src="outils/spec2.png" class="w-80 h-96 " alt="">
+                    <p class="text-xl pt-6">Special product 1</p>
+                    <p class="">by Author Name</p>
+                    <p><span class="line-through">17 500 F CFA</span> <span class="text-[hsl(358,100%,70%)]">20%
+                            off</span></p>
+                </span>
+                <span
+                    class="   py-6 flex flex-col justify-center items-center space-y-3 col-span-6 lg:col-span-2 hidden xl:flex">
+                    <img src="outils/spec3.png" class="w-80 h-96 " alt="">
+                    <p class="text-xl pt-6">Special product 1</p>
+                    <p class="">by Author Name</p>
+                    <p><span class="line-through">17 500 F CFA</span> <span class="text-[hsl(358,100%,70%)]">20%
+                            off</span></p>
+                </span>
+                <span
+                    class="b   py-6 flex flex-col justify-center items-center space-y-3 col-span-6 lg:col-span-3 xl:col-span-2">
+                    <img src="outils/spec4.png" class="w-80 h-96 " alt="">
+                    <p class="text-xl pt-6">Special product 1</p>
+                    <p class="">by Author Name</p>
+                    <p><span class="line-through">17 500 F CFA</span> <span class="text-[hsl(358,100%,70%)]">20%
+                            off</span></p>
+                </span>
+                <span
+                    class="   py-6 flex flex-col justify-center items-center space-y-3 col-span-6 col-span-6 lg:col-span-3 xl:col-span-2">
+                    <img src="outils/spec5.png" class="w-80 h-96 " alt="">
+                    <p class="text-xl pt-6">Special product 1</p>
+                    <p class="">by Author Name</p>
+                    <p><span class="line-through">17 500 F CFA</span> <span class="text-[hsl(358,100%,70%)]">20%
+                            off</span></p>
+                </span>
+            </div>
+        </section>
+        <!-- derniere section -->
+        <section class="grid grid-cols-6 lg:flex w-full gap-6 p-10">
+
+            <!-- LEFT -->
+            <div class="col-span-6 xl:flex-[1.3]">
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4">
+                        <span class="w-[18rem] lg:w-[13rem] xl:w-[18rem]">
+                            <img src="outils/blog.jpg" class="w-full h-auto" alt="">
+                        </span>
+                        <span class="space-y-2">
+                            <p class="text-[hsl(358,100%,70%)]">May 30, 2018 / Life Style</p>
+                            <p class="font-bold">Book News</p>
+                            <p class="font-bold">Missed This Week</p>
+                            <p>by Admin</p>
+                        </span>
+                    </div>
+
+                    <div class="flex items-center gap-4">
+                        <span class="w-[18rem] lg:w-[13rem] xl:w-[18rem]">
+                            <img src="outils/blog2.jpg" class="w-full h-auto" alt="">
+                        </span>
+                        <span class="space-y-2">
+                            <p class="text-[hsl(358,100%,70%)]">May 30, 2018 / Life Style</p>
+                            <p class="font-bold">Book News</p>
+                            <p class="font-bold">Missed This Week</p>
+                            <p>by Admin</p>
+                        </span>
+                    </div>
+
+                    <div class="flex items-center gap-4">
+                        <span class="w-[18rem] lg:w-[13rem] xl:w-[18rem]">
+                            <img src="outils/blog3.jpg" class="w-full h-auto" alt="">
+                        </span>
+                        <span class="space-y-2">
+                            <p class="text-[hsl(358,100%,70%)]">May 30, 2018 / Life Style</p>
+                            <p class="font-bold">Book News</p>
+                            <p class="font-bold">Missed This Week</p>
+                            <p>by Admin</p>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CENTER -->
+            <div class="col-span-6 xl:flex-[3]">
+                <img src="outils/blog4.jpg" class="w-full h-[30rem] lg:h-[14rem] xl:h-[26rem] object-cover" alt="">
+                <p class="text-[hsl(358,100%,70%)]">April 19, 2017 / Fashion</p>
+                <p>by Admin</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+
+            <!-- RIGHT -->
+            <div
+                class="col-span-6 flex justify-center items-center flex-col bg-[hsl(351,58%,87%)] lg:px-10 xl:px-32 py-20 text-white">
+                <p class="font-bold text-xl text-center">Stay In Touch With Our</p>
+                <p class="font-bold text-xl">Updates</p>
+                <p class="pt-10">Newsletter to get in touch</p>
+
+                <div class="text-start pt-16">
+                    <h3><span>Search books...</span> <span><i class="bi bi-arrow-right"></i></span></h3>
+                    <hr class="w-full mt-6 border-[hsl(197,27%,85%)]">
+                </div>
+            </div>
+
+        </section>
+
+
+
+    </main>
+    <footer>
+        <!-- top -->
+        <div class="flex justify-between p-10 bg-[hsl(35,65%,96%)]">
+            <!-- left -->
+            <div class="sm:flex items-center space-x-3">
+                <img src="outils/icon1.png" alt="">
+                <span class="">
+                    <p>Free Shipping</p>
+                <p>Select bettwen range of texbook and media.</p>
+                </span>
+            </div>
+            <!-- medium -->
+            <div class="sm:flex items-center space-x-3">
+                <img src="outils/icon1.png" alt="">
+                <span class="">
+                    <p>Free Shipping</p>
+                <p>Select bettwen range of texbook and media.</p>
+                </span>
+            </div>
+            <!-- right -->
+            <div class="sm:flex items-center space-x-3">
+                <img src="outils/icon1.png" alt="">
+                <span class="">
+                    <p>Free Shipping</p>
+                <p>Select bettwen range of texbook and media.</p>
+                </span>
+            </div>
+        </div>
+        <!-- bottom -->
+        <div class="grid grid-cols-6 p-10 xl:flex justify-between">
+            <!-- left -->
+            <div class="col-span-6 sm:col-span-3">
+                <div>
+                    <h3 class="text-2xl mt-6 lg:mt-0">contact</h3>
+                    <hr class="w-20 mt-6 border-[hsl(358,100%,70%)]">
+                </div>
+                <div class="flex items-center space-x-4 mt-6">
+                    <span class="text-2xl font-bold"><i class="fa-solid fa-location-dot"></i></span>
+                    <span>
+                        <p>1998 Wall Street 707,</p>
+                        <p>Washington DC, USA</p>
+                    </span>
+                </div>
+                <div class="flex items-center space-x-4 mt-2">
+                    <span class="text-2xl font-bold"><i class="fa-solid fa-envelope"></i></span>
+                    <span>
+                        <p>bookmart@gmail.com</p>
+                        <p>support@gmail.com</p>
+                    </span>
+                </div>
+                <div class="flex items-center space-x-4 mt-2">
+                    <span class="text-2xl font-bold"><i class="fa-solid fa-location-dot"></i></span>
+                    <span>
+                        <p>(84) 0123456789</p>
+                        <p>(84) 00123 456 789</p>
+                    </span>
+                </div>
+            </div>
+            <!-- medium-1 -->
+            <div class="col-span-6 sm:col-span-3">
+                <div>
+                    <h3 class="text-2xl mt-6 lg:mt-0">Information</h3>
+                    <hr class="w-20 mt-6 border-[hsl(358,100%,70%)]">
+                </div>
+                <div class="flex items-center space-x-4 mt-6">
+                    
+                        <p>Contact Us</p>
+                </div>
+                <div class="flex items-center space-x-4 mt-2">
+                  
+                        <p>Site Map</p>
+                </div>
+                <div class="flex items-center space-x-4 mt-2">
+                   
+                        <p>About Us</p>
+                </div>
+                <div class="flex items-center space-x-4 mt-2">
+                   
+                        <p>Costumer Service</p>
+                </div>
+            </div>
+            <!-- medium-2 -->
+            <div class="col-span-6 sm:col-span-3">
+                <div>
+                    <h3 class="text-2xl mt-6 lg:mt-0">My Account</h3>
+                    <hr class="w-20 mt-6 border-[hsl(358,100%,70%)]">
+                </div>
+                <div class="flex items-center space-x-4 mt-6">
+            
+                        <p>Sign In</p>
+                </div>
+                <div class="flex items-center space-x-4 mt-2">
+          
+                        <p>View Cart</p>
+                </div>
+                <div class="flex items-center space-x-4 mt-2">
+          
+                        <p>My Wishlist</p>
+                </div>
+                <div class="flex items-center space-x-4 mt-2">
+          
+                        <p>Track My Order</p>
+                </div>
+                <div class="flex items-center space-x-4 mt-2">
+          
+                        <p>Help</p>
+                </div>
+            </div>
+            <!-- right -->
+            <div class="col-span-6 sm:col-span-3">
+                <div>
+                    <h3 class="text-2xl mt-6 lg:mt-0">Instagram</h3>
+                    <hr class="w-20 mt-6 border-[hsl(358,100%,70%)]">
+                </div>
+                <div class="flex items-center space-x-4 mt-6">
+                    <img src="outils/ins1.png" class="w-[6em] 2xl:w-[10em]" alt="">
+                    <img src="outils/ins2.png" class="w-[6em] 2xl:w-[10em]" alt="">
+                    <img src="outils/ins3.png" class="w-[6em] 2xl:w-[10em]" alt="">
+                </div>
+                <div class="">
+                    <p class="text-[hsl(358,100%,70%)]">May 30, 2018 / Life Style</p>
+                    <i class="bi bi-facebook"></i>
+                    <i class="bi bi-twitter"></i>
+                    <i class="bi bi-instagram"></i>
+                    <i class="bi bi-pinterest"></i>
+                    <i class="bi bi-linkedin"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
